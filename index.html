@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SGPA & CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>📘 SGPA & CGPA Calculator</h2>
+
+    <h3>🎯 SGPA</h3>
+    <input type="number" id="subs" placeholder="Number of Subjects">
+    <button onclick="addInputs('subs','subjectInputs','Subject','c','g')">Add Subjects</button>
+    <div id="subjectInputs"></div>
+    <button onclick="calcSGPA()">😎Calculate SGPA</button>
+    <div class="result" id="sgpaRes">👉Your SGPA will appear here</div>
+
+    <div class="section">
+      <h3>🏆 CGPA</h3>
+      <input type="number" id="sems" placeholder="Number of Semesters">
+      <button onclick="addInputs('sems','semInputs','Sem','s')">Add Semester Inputs</button>
+      <div id="semInputs"></div>
+      <button onclick="calcCGPA()">😎Calculate CGPA</button>
+      <div class="result" id="cgpaRes">👉Your CGPA will appear here</div>
+      <textarea id="percentArea" placeholder="Your Percentage (CGPA × 9.5) will appear here..."></textarea>
+    </div>
+
+    <button onclick="resetAll()">🧹 Clear All</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
